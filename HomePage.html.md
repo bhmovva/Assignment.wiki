@@ -23,12 +23,12 @@
       </ul> 
       </div>
       </div>
-<div class="jumbotron">
+         <div class="jumbotron">
          <div class="container">
         <h1> Welcome to the animal's world</h1>
         <p> Adopt an animal and welcome home happiness </p>
         </div>
-        </div>
-     </body>
- </html>
+   </div>
+ </body>
+</html>
 
