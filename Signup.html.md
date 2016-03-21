@@ -4,7 +4,7 @@
     </head>
     <body>
         <center>
-        <input type="text" id="username" placeholder="UserName"></br>
+        <input type = "text" id = "username" placeholder = "UserName">
         <input type="password" id="password" placeholder="Password"></br>
         <input type="button" value="Log On" onClick="clicked()"></br>
         </center>    
