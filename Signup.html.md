@@ -5,9 +5,9 @@
     <body>
         <center>
         <input type = "text" id = "username" placeholder = "UserName">
-        <input type="password" id="password" placeholder="Password"></br>
-        <input type="button" value="Log On" onClick="clicked()"></br>
+        <input type = "password" id = "password" placeholder = "Password">
+        <input type = "button" value = "Log On" onClick = "clicked()">
         </center>    
-        <script type="text/JavaScript" src="js/mainpage.js"></script>
+        <script type = "text/JavaScript" src = "js/mainpage.js"> </script>
    </body>
 </html>
