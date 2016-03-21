@@ -6,7 +6,6 @@
     <body>
         <div class = "container">
         <div class = "header">
-
         <h1>log in to google </h1>
         </div>
         <form name="login" onsubmit="return validateForm() ;" method = "post">
@@ -20,7 +19,27 @@
 <script>
 
 var count=2
-function clicked(){
-
-   </body>
+function clicked() {
+  
+  var user = document.getElementById('username');
+  var pass = documn et.getElementById('password');
+  
+  var coruser = "bhushan";
+  var corpass = "12345";
+  
+  if(user.value == coruser) {
+   
+   if(pass.value == corpass) {
+   
+   window.alert("You are logged in as "+ user.value);
+   window.open("http://wwww.google.com");
+   } else {
+       window.alert("Incorrect username or password");
+    }
+  } else {
+       window.alert("Incorrect username or password");
+    }
+}
+</script>
+ </body>
 </html>
