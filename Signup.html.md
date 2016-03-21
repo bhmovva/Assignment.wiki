@@ -1,7 +1,6 @@
 <html>
     <head>
         <title> Welcome! </title>
-        <link rel = "stylesheet" type="text/css" href="css/login.css">
     </head>
     <body>
         <div class = "container">
@@ -13,7 +12,7 @@
         <li> UserName:<input class = "username" type = "text" name= "Username">
         </li>
         <li>Password: <input class = "password" type = "password" name = "Password"> </li> </ul>
-        <input type = "button" class="submit" value = "Log On" name="submit" onClick = "clicked()">
+        <li>LogIn<input type = "button" value = "Log In" name="submit" onClick = "clicked()"></li>
        </form>
     </div>
 <script>
