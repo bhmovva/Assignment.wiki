@@ -19,17 +19,10 @@
       <div class="row">
            <div class="col-md-4">
       <ul class="pull-left">
-          <li><a href="Sign-up.html">SignUp</a></li>
-          <li><a href="help.html">Help</a></li>
+          <li><a href="Signup.html">SignUp</a></li>
       </ul> 
       </div>
       </div>
-      <div class="jumbotron">
-         <div class="container">
-        <h1> Welcome to the animal's world</h1>
-        <p> Adopt an animal and welcome home happiness </p>
-        </div>
-        </div>
-   </body>
+     </body>
  </html>
 
