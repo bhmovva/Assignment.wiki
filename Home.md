@@ -1,5 +1,4 @@
-<!DOCTYPE html>
- <html>
+<html>
       <head>
     <link href="http://s3.amazonaws.com/codecademy-content/courses/ltp/css/shift.css" rel="stylesheet">
     <link rel="stylesheet" href="main.css">
