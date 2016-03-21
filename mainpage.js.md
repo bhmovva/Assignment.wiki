@@ -3,8 +3,8 @@ function clicked() {
   var user = document.getElementById('username');
   var pass = documn et.getElementById('password');
   
-  var coruser = "test";
-  var corpass = "123";
+  var coruser = "bhushan";
+  var corpass = "12345";
   
   if(user.value == coruser) {
    
